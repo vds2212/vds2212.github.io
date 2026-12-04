@@ -51,7 +51,7 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/File-Explorer.png" context="File-Explorer" width="320"/>
 
 
-### Fuzzy-Finder (19.9)
+### Fuzzy-Finder (20.0)
 
 - [Fff.nvim](https://github.com/dmtrKovalenko/fff.nvim) (11.3k)
 - [Fzf.vim](https://github.com/junegunn/fzf.vim) (10.3k)
@@ -94,9 +94,9 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/Go.png" context="Go" width="320"/>
 
 
-### Colorschemes (15.8)
+### Colorschemes (15.9)
 
-- [Gruvbox](https://github.com/morhetz/gruvbox) (15.8k)
+- [Gruvbox](https://github.com/morhetz/gruvbox) (15.9k)
 - [Vim-Colors-Solarized](https://github.com/altercation/vim-colors-solarized) (6.6k)
 - [Everforest](https://github.com/sainnhe/everforest) (4.3k)
 - [Onedark.vim](https://github.com/joshdick/onedark.vim) (4.0k)
@@ -155,9 +155,9 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/Motion.png" context="Motion" width="320"/>
 
 
-### Markdown (8.0)
+### Markdown (8.1)
 
-- [Markdown-Preview.nvim](https://github.com/iamcco/markdown-preview.nvim) (8.0k)
+- [Markdown-Preview.nvim](https://github.com/iamcco/markdown-preview.nvim) (8.1k)
 - [Vim-Markdown](https://github.com/preservim/vim-markdown) (4.8k)
 - [Marksman](https://github.com/artempyanykh/marksman) (3.4k)
 - [Vim-Instant-Markdown](https://github.com/instant-markdown/vim-instant-markdown) (2.8k)
@@ -252,6 +252,16 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/Terminal-Integration.png" context="Terminal-Integration" width="320"/>
 
 
+### Formatting (5.5)
+
+- [Vim-Autoformat](https://github.com/vim-autoformat/vim-autoformat) (2.3k)
+- [Vim-Prettier](https://github.com/prettier/vim-prettier) (1.8k)
+- [Vim-Codefmt](https://github.com/google/vim-codefmt) (1.1k)
+- [Coc-Prettier](https://github.com/neoclide/coc-prettier) (0.5k)
+
+<img src="graphs/Formatting.png" context="Formatting" width="320"/>
+
+
 ### Python (5.5)
 
 - [Python-Mode](https://github.com/python-mode/python-mode) (5.5k)
@@ -266,16 +276,6 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/Python.png" context="Python" width="320"/>
 
 
-### Formatting (5.5)
-
-- [Vim-Autoformat](https://github.com/vim-autoformat/vim-autoformat) (2.3k)
-- [Vim-Prettier](https://github.com/prettier/vim-prettier) (1.8k)
-- [Vim-Codefmt](https://github.com/google/vim-codefmt) (1.1k)
-- [Coc-Prettier](https://github.com/neoclide/coc-prettier) (0.5k)
-
-<img src="graphs/Formatting.png" context="Formatting" width="320"/>
-
-
 ### Startup (5.4)
 
 - [Vim-Startify](https://github.com/mhinz/vim-startify) (5.4k)
@@ -288,7 +288,7 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 - [IndentLine](https://github.com/Yggdroot/indentLine) (4.1k)
 - [Editorconfig-Vim](https://github.com/editorconfig/editorconfig-vim) (3.2k)
 - [Vim-Indent-Guides](https://github.com/preservim/vim-indent-guides) (2.7k)
-- [Vim-Sleuth](https://github.com/tpope/vim-sleuth) (2.1k)
+- [Vim-Sleuth](https://github.com/tpope/vim-sleuth) (2.2k)
 
 <img src="graphs/Indent.png" context="Indent" width="320"/>
 
@@ -550,4 +550,4 @@ My review is based on months of collecting plugins via blogs but also via plugin
 
 I have restricted the list (but not the graphs) to the plugins that supports both Vim and Neovim.
 
-Last update: 2026/11/27 10:33:01
+Last update: 2026/12/04 11:53:17
