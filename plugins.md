@@ -191,7 +191,7 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/Snippet.png" context="Snippet" width="320"/>
 
 
-### Keybinding (7.4)
+### Keybinding (7.5)
 
 - [Vim-Which-Key](https://github.com/liuchengxu/vim-which-key) (2.0k)
 
@@ -252,7 +252,7 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 <img src="graphs/Terminal-Integration.png" context="Terminal-Integration" width="320"/>
 
 
-### Formatting (5.5)
+### Formatting (5.6)
 
 - [Vim-Autoformat](https://github.com/vim-autoformat/vim-autoformat) (2.3k)
 - [Vim-Prettier](https://github.com/prettier/vim-prettier) (1.8k)
@@ -268,7 +268,7 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 - [Vim-Flake8](https://github.com/nvie/vim-flake8) (1.1k)
 - [Semshi](https://github.com/numirias/semshi) (1.0k)
 - [Vim-Python-Pep8-Indent](https://github.com/Vimjas/vim-python-pep8-indent) (0.8k)
-- [SimpylFold](https://github.com/tmhedberg/SimpylFold) (0.7k)
+- [SimpylFold](https://github.com/tmhedberg/SimpylFold) (0.6k)
   [My favorite]
 - [Vim-Virtualenv](https://github.com/jmcantrell/vim-virtualenv) (0.6k)
 - [Jupyter-Vim](https://github.com/jupyter-vim/jupyter-vim) (0.6k)
@@ -288,7 +288,7 @@ The [My Recommendations](#my-recommendations) section contains Vim plugins that 
 - [IndentLine](https://github.com/Yggdroot/indentLine) (4.1k)
 - [Editorconfig-Vim](https://github.com/editorconfig/editorconfig-vim) (3.2k)
 - [Vim-Indent-Guides](https://github.com/preservim/vim-indent-guides) (2.7k)
-- [Vim-Sleuth](https://github.com/tpope/vim-sleuth) (2.2k)
+- [Vim-Sleuth](https://github.com/tpope/vim-sleuth) (2.1k)
 
 <img src="graphs/Indent.png" context="Indent" width="320"/>
 
@@ -550,4 +550,4 @@ My review is based on months of collecting plugins via blogs but also via plugin
 
 I have restricted the list (but not the graphs) to the plugins that supports both Vim and Neovim.
 
-Last update: 2026/12/04 11:53:17
+Last update: 2026/12/11 07:39:22
